@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spira — Websites for local Swedish businesses that get found & booked</title>
+  <meta name="description" content="Spira builds fast, modern websites for tradespeople, clinics, lawyers & local service businesses across Sweden. Fixed prices, no hidden costs, you own your site. Rated 4.96 on Reco." />
+  <meta name="theme-color" content="#090909" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23090909'/%3E%3Cg fill='%23c14ce6'%3E%3Crect x='11.1' y='9.5' width='1.8' height='11' rx='.9'/%3E%3Cpath d='M11.9 13C8.4 13.5 5.4 11.1 5.1 7 9.1 6.8 12.3 8.8 11.9 13Z'/%3E%3Cpath d='M12.1 11.4C11.9 7.4 14.9 4.7 19 4.9 18.8 9 15.6 11.6 12.1 11.4Z'/%3E%3C/g%3E%3C/svg%3E" />
+  <meta property="og:title" content="Spira — Websites for local Swedish businesses" />
+  <meta property="og:description" content="Fast, modern websites for local service businesses. Fixed prices, no hidden costs. Rated 4.96 on Reco across 118 reviews." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- shared brand gradient for the Spira sprout mark -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="spiraGrad" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#6a4cf5" />
+        <stop offset="1" stop-color="#d44df0" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="wordmark" href="#top" aria-label="Spira home">
+        <span class="wordmark__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="url(#spiraGrad)"><rect x="11.1" y="9.5" width="1.8" height="12" rx="0.9"/><path d="M11.9 13C8.4 13.5 5.4 11.1 5.1 7 9.1 6.8 12.3 8.8 11.9 13Z"/><path d="M12.1 11.4C11.9 7.4 14.9 4.7 19 4.9 18.8 9 15.6 11.6 12.1 11.4Z"/></svg></span>Spira
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">Process</a>
+        <a href="#cities">Cities</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="btn btn--secondary nav__signin" href="#contact">Sign in</a>
+        <a class="btn btn--primary" href="#contact">Get a fixed-price quote</a>
+        <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav__mobile" id="navMobile" hidden>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#process">Process</a>
+      <a href="#cities">Cities</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--primary" href="#contact">Get a fixed-price quote</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container">
+        <!-- Principle 2: proof above the fold -->
+        <a class="reco" href="#reviews" aria-label="Rated 4.96 out of 5 on Reco across 118 reviews">
+          <span class="reco__stars" aria-hidden="true">★★★★★</span>
+          <span class="reco__score">4.96</span>
+          <span class="reco__meta">on Reco · 118 reviews</span>
+        </a>
+
+        <!-- Principle 1: name the customer out loud -->
+        <h1 class="hero__title">
+          Websites for tradespeople,<br />clinics &amp; local service firms.
+        </h1>
+        <!-- Principle 4: lead with the outcome -->
+        <p class="hero__sub">
+          We build fast, modern sites that get small Swedish businesses <em>found on Google,
+          trusted by visitors, and booked by customers.</em> Works the same for a 2 MSEK firm
+          and a 600 MSEK one.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary btn--lg" href="#pricing">See fixed prices</a>
+          <!-- Principle 7: human, low-friction CTA -->
+          <a class="btn btn--secondary btn--lg" href="#contact">Book a 20-min call with William →</a>
+        </div>
+
+        <!-- Principle 3: kill price &amp; risk anxiety, up high -->
+        <ul class="hero__pills" aria-label="What you get">
+          <li>Fixed price, always</li>
+          <li>No hidden costs</li>
+          <li>You own your site</li>
+          <li>Live in 3 weeks</li>
+        </ul>
+
+        <!-- Product mockup tile (Principle 6: the site demonstrates the product) -->
+        <div class="mockup" aria-hidden="true">
+          <div class="mockup__bar">
+            <span class="mockup__dotrow"><i></i><i></i><i></i></span>
+            <span class="mockup__url">lindqvist-bygg.se</span>
+          </div>
+          <div class="mockup__body">
+            <!-- mini site top bar -->
+            <div class="mini__nav">
+              <span class="mini__logo"><i></i>Lindqvist Bygg</span>
+              <span class="mini__links"><b>Tjänster</b><b>Projekt</b><b>Om oss</b></span>
+              <span class="mini__cta">Ring oss</span>
+            </div>
+
+            <!-- mini hero: copy + image -->
+            <div class="mini__hero">
+              <div class="mini__copy">
+                <span class="mini__eyebrow">Byggfirma i Norrköping</span>
+                <h4 class="mini__title">Bygg som håller.<br />Pris som stämmer.</h4>
+                <p class="mini__lead">Tillbyggnad, renovering och nybyggnation — fast pris,
+                  färdigt i tid, fullt försäkrat.</p>
+                <div class="mini__btns">
+                  <span class="mini__btn mini__btn--solid">Begär offert</span>
+                  <span class="mini__btn mini__btn--ghost">Se projekt →</span>
+                </div>
+                <div class="mini__rating"><b>★★★★★</b> 4.9 · 87 omdömen på Google</div>
+              </div>
+              <div class="mini__photo">
+                <span class="mini__photo-tag">Villa, Vrinnevi</span>
+              </div>
+            </div>
+
+            <!-- mini service cards -->
+            <div class="mini__grid">
+              <div class="mini__card"><span class="mini__ico"></span><b>Tillbyggnad</b><i>Mer yta, smart planerat.</i></div>
+              <div class="mini__card"><span class="mini__ico"></span><b>Renovering</b><i>Kök, bad &amp; helrenovering.</i></div>
+              <div class="mini__card"><span class="mini__ico"></span><b>Nybyggnation</b><i>Nyckelfärdiga hus.</i></div>
+            </div>
+
+            <!-- mini trust strip -->
+            <div class="mini__trust">
+              <span>20 års erfarenhet</span><em>·</em>
+              <span>Godkänd F-skatt</span><em>·</em>
+              <span>10 års garanti</span><em>·</em>
+              <span>Fast pris</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST MARQUEE ============ -->
+    <section class="marquee" aria-label="By the numbers">
+      <div class="marquee__track">
+        <span>240+ sites launched</span><span class="dot">·</span>
+        <span>4.96 on Reco</span><span class="dot">·</span>
+        <span>Fixed prices</span><span class="dot">·</span>
+        <span>#1 for “webbyrå Norrköping”</span><span class="dot">·</span>
+        <span>30-day satisfaction guarantee</span><span class="dot">·</span>
+        <span>240+ sites launched</span><span class="dot">·</span>
+        <span>4.96 on Reco</span><span class="dot">·</span>
+        <span>Fixed prices</span><span class="dot">·</span>
+        <span>#1 for “webbyrå Norrköping”</span><span class="dot">·</span>
+        <span>30-day satisfaction guarantee</span><span class="dot">·</span>
+      </div>
+    </section>
+
+    <!-- ============ ICP / BUILT FOR ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <p class="eyebrow">Built for your trade</p>
+        <h2 class="section__title">We make the website your industry actually needs.</h2>
+        <p class="section__lead">
+          We don’t build “for companies.” We build for <em>your</em> business — with the pages,
+          proof and booking flow your customers expect. Pick yours:
+        </p>
+
+        <div class="icp-grid">
+          <a class="icp" href="#contact">
+            <span class="icp__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5 19 10l-2 2-4.5-4.5z"/><path d="m12.5 7.5-8 8a1.8 1.8 0 0 0 0 2.5l1.5 1.5a1.8 1.8 0 0 0 2.5 0l8-8"/><path d="m14.5 5.5 1-1a2.2 2.2 0 0 1 3 0l.5.5a2.2 2.2 0 0 1 0 3l-1 1"/></svg></span>
+            Tradespeople &amp; builders</a>
+          <a class="icp" href="#contact">
+            <span class="icp__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v5a4 4 0 0 0 8 0V3"/><path d="M9 12v3a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="11" r="2"/></svg></span>
+            Clinics &amp; dentists</a>
+          <a class="icp" href="#contact">
+            <span class="icp__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17"/><path d="M7 20h10"/><path d="M5 7h14"/><path d="m5 7-2.2 5a3 3 0 0 0 4.4 0z"/><path d="m19 7-2.2 5a3 3 0 0 0 4.4 0z"/></svg></span>
+            Lawyers &amp; advisors</a>
+          <a class="icp" href="#contact">
+            <span class="icp__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h11V6a3 3 0 0 1 6 0v5"/><path d="M3 11v3a3 3 0 0 0 3 3h5a3 3 0 0 0 3-3v-3"/><path d="M8.5 17v4"/></svg></span>
+            Cleaning firms</a>
+          <a class="icp" href="#contact">
+            <span class="icp__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20"/><path d="M8.1 15.9 20 4"/></svg></span>
+            Salons &amp; barbers</a>
+          <a class="icp" href="#contact">
+            <span class="icp__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v7a2 2 0 0 0 4 0V3"/><path d="M8 10v11"/><path d="M16 3c-1.7 0-3 2-3 5s1.3 4 3 4"/><path d="M16 3v18"/></svg></span>
+            Restaurants &amp; cafés</a>
+          <a class="icp" href="#contact">
+            <span class="icp__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14 5.6 9a2 2 0 0 1 1.9-1.4h9a2 2 0 0 1 1.9 1.4L20 14"/><path d="M4 14h16v4a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M7 16.5h.01M17 16.5h.01"/></svg></span>
+            Auto &amp; car dealers</a>
+          <a class="icp" href="#contact">
+            <span class="icp__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10.5 9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg></span>
+            Real estate &amp; brokers</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUTCOMES (gradient spotlight cards) ============ -->
+    <section class="section section--tight" id="outcomes">
+      <div class="container">
+        <p class="eyebrow">Why it pays for itself</p>
+        <h2 class="section__title">A site isn’t a brochure.<br />It’s your best salesperson.</h2>
+
+        <div class="outcomes">
+          <article class="spotlight spotlight--violet">
+            <span class="spotlight__num">01</span>
+            <h3>Get found</h3>
+            <p>Built on a fast, SEO-ready foundation so you rank for the searches your
+              customers actually make — <em>“elektriker Linköping”</em>, not vanity terms.</p>
+          </article>
+          <article class="spotlight spotlight--magenta">
+            <span class="spotlight__num">02</span>
+            <h3>Get trusted</h3>
+            <p>Reviews, named cases and a clean, modern design that makes a first-time
+              visitor believe you’re the safe choice before they’ve called.</p>
+          </article>
+          <article class="spotlight spotlight--orange">
+            <span class="spotlight__num">03</span>
+            <h3>Get booked</h3>
+            <p>Every page points to one action — call, book, or request a quote — so more
+              of the traffic you earn turns into real jobs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process">
+      <div class="container">
+        <p class="eyebrow">How it goes</p>
+        <h2 class="section__title">Four steps. Three weeks. No surprises.</h2>
+        <p class="section__lead">A clear, fixed path from first call to launch — so an
+          intangible service feels safe and predictable.</p>
+
+        <ol class="process">
+          <li class="process__step">
+            <span class="process__no">1</span>
+            <h3>Intro call</h3>
+            <p>A free 20-minute call with William. We learn your business and tell you
+              honestly if we’re a fit. No sales script.</p>
+          </li>
+          <li class="process__step">
+            <span class="process__no">2</span>
+            <h3>Fixed quote</h3>
+            <p>You get a written, fixed price and timeline within 24 hours. What you see
+              is what you pay — to the krona.</p>
+          </li>
+          <li class="process__step">
+            <span class="process__no">3</span>
+            <h3>We build</h3>
+            <p>Custom design, your content written for you, mobile-first and fast.
+              One round of revisions included.</p>
+          </li>
+          <li class="process__step">
+            <span class="process__no">4</span>
+            <h3>Launch &amp; own</h3>
+            <p>We launch, hand over full ownership and keys, and stay on call.
+              No lock-in, ever.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <p class="eyebrow">Transparent pricing</p>
+        <h2 class="section__title">Fixed prices. No hidden costs.</h2>
+        <p class="section__lead">Two productized packages and a clear add-on. Pay once,
+          or spread it monthly — your call.</p>
+
+        <div class="ptabs" role="tablist" aria-label="Billing">
+          <button class="ptab is-active" data-bill="once" role="tab" aria-selected="true">One-time</button>
+          <button class="ptab" data-bill="monthly" role="tab" aria-selected="false">Monthly</button>
+        </div>
+
+        <div class="pricing">
+          <article class="pcard">
+            <h3 class="pcard__name">Starter</h3>
+            <p class="pcard__desc">A sharp, single-page site that gets a new local business online and ranking — fast.</p>
+            <p class="pcard__price"><span class="price" data-once="14&nbsp;900 kr" data-monthly="990 kr">14&nbsp;900 kr</span><span class="price__per" data-once="one-time" data-monthly="/ mo · 18 mo">one-time</span></p>
+            <a class="btn btn--secondary btn--block" href="#contact">Choose Starter</a>
+            <ul class="pcard__feats">
+              <li>One-page custom design</li>
+              <li>Copywriting done for you</li>
+              <li>Google Business setup</li>
+              <li>Mobile-first &amp; fast</li>
+              <li>Live in ~2 weeks</li>
+            </ul>
+          </article>
+
+          <article class="pcard pcard--featured">
+            <span class="pcard__badge">Most chosen</span>
+            <h3 class="pcard__name">Business</h3>
+            <p class="pcard__desc">A multi-page site engineered to rank, build trust and turn visitors into booked jobs.</p>
+            <p class="pcard__price"><span class="price" data-once="29&nbsp;900 kr" data-monthly="1&nbsp;790 kr">29&nbsp;900 kr</span><span class="price__per" data-once="one-time" data-monthly="/ mo · 18 mo">one-time</span></p>
+            <a class="btn btn--primary btn--block" href="#contact">Choose Business</a>
+            <ul class="pcard__feats">
+              <li>Up to 8 custom pages</li>
+              <li>On-page SEO + 5 local keywords</li>
+              <li>Reviews &amp; testimonial wall</li>
+              <li>Booking / quote form</li>
+              <li>2 case-study pages</li>
+              <li>Live in ~3 weeks</li>
+            </ul>
+          </article>
+
+          <article class="pcard">
+            <h3 class="pcard__name">Local SEO</h3>
+            <p class="pcard__desc">Programmatic landing pages for every city &amp; service you sell — a compounding lead engine.</p>
+            <p class="pcard__price"><span class="price" data-once="from 3&nbsp;900 kr" data-monthly="from 1&nbsp;200 kr">from 3&nbsp;900 kr</span><span class="price__per" data-once="/ mo" data-monthly="/ mo">/ mo</span></p>
+            <a class="btn btn--secondary btn--block" href="#contact">Add Local SEO</a>
+            <ul class="pcard__feats">
+              <li>A page per city you serve</li>
+              <li>A page per service you offer</li>
+              <li>Monthly ranking report</li>
+              <li>Free site audit included</li>
+              <li>Cancel anytime</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Principle 3: risk reversal -->
+        <div class="guarantee">
+          <span class="guarantee__check" aria-hidden="true">✓</span>
+          <p><strong>30-day satisfaction guarantee.</strong> If you don’t love the site we
+            deliver, you don’t pay. No hidden costs, no lock-in — and you own your site and
+            domain from day one.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS / TESTIMONIAL WALL ============ -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <p class="eyebrow">Love letters from our customers</p>
+        <h2 class="section__title">4.96 on Reco. 118 reviews.<br />Read a few.</h2>
+
+        <div class="walls">
+          <figure class="quote">
+            <blockquote>“We went from page three to ringing phones in a month. The quote was
+              fixed and they hit it to the day.”</blockquote>
+            <figcaption><span class="ava ava--a">EL</span><span><strong>Erik Lindqvist</strong>Lindqvist Bygg, Norrköping</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Finally a site that looks like our clinic. Bookings are up 40%
+              and patients say they found us on Google.”</blockquote>
+            <figcaption><span class="ava ava--b">SM</span><span><strong>Sara Movitz</strong>Tandvård Centrum, Linköping</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“No surprises, no upsell. Fixed price, owned the site, done in
+              three weeks. I’ve recommended William to four friends.”</blockquote>
+            <figcaption><span class="ava ava--c">JN</span><span><strong>Johan Nyström</strong>Nyström Städ, Norrköping</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“They named our exact business on the call. It was obvious they’d
+              built for law firms before.”</blockquote>
+            <figcaption><span class="ava ava--d">AÖ</span><span><strong>Anna Öberg</strong>Öberg Juridik, Stockholm</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="logos" aria-label="A few of the businesses we've built for">
+          <span>Lindqvist Bygg</span>
+          <span>Tandvård Centrum</span>
+          <span>Nyström Städ</span>
+          <span>Öberg Juridik</span>
+          <span>Salong Vera</span>
+          <span>Café Nordis</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CASE STUDIES ============ -->
+    <section class="section section--tight">
+      <div class="container">
+        <p class="eyebrow">Proof, with numbers</p>
+        <h2 class="section__title">Before &amp; after.</h2>
+
+        <div class="cases">
+          <article class="case">
+            <div class="case__metric">+182%</div>
+            <h3>Lindqvist Bygg</h3>
+            <p>Quote requests in 90 days after launch, ranking #1 for “byggfirma Norrköping”.</p>
+            <span class="case__tag">Tradespeople</span>
+          </article>
+          <article class="case">
+            <div class="case__metric">+40%</div>
+            <h3>Tandvård Centrum</h3>
+            <p>Online bookings, with a mobile-first redesign and a Google Business overhaul.</p>
+            <span class="case__tag">Clinic</span>
+          </article>
+          <article class="case">
+            <div class="case__metric">3 wks</div>
+            <h3>Nyström Städ</h3>
+            <p>From no website to a fully booked spring season — built and launched in three weeks.</p>
+            <span class="case__tag">Cleaning</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CITIES / LOCAL SEO ============ -->
+    <section class="section" id="cities">
+      <div class="container">
+        <p class="eyebrow">Own your search</p>
+        <h2 class="section__title">We build a page for every city you serve.</h2>
+        <p class="section__lead">Our own site ranks #1 for <em>“webbyrå Norrköping”</em> — that’s
+          the proof we can do it for you. Here’s where we work:</p>
+
+        <div class="cities">
+          <a href="#contact">Webbyrå Stockholm</a>
+          <a href="#contact">Webbyrå Göteborg</a>
+          <a href="#contact">Webbyrå Malmö</a>
+          <a href="#contact">Webbyrå Norrköping</a>
+          <a href="#contact">Webbyrå Linköping</a>
+          <a href="#contact">Webbyrå Uppsala</a>
+          <a href="#contact">Webbyrå Västerås</a>
+          <a href="#contact">Webbyrå Örebro</a>
+          <a href="#contact">Webbyrå Helsingborg</a>
+          <a href="#contact">Webbyrå Jönköping</a>
+          <a href="#contact">Webbyrå Borås</a>
+          <a href="#contact">+ your city</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <p class="eyebrow">The scary questions, answered</p>
+        <h2 class="section__title">Frequently asked.</h2>
+
+        <div class="faq">
+          <details class="faq__row">
+            <summary>What does it really cost? Any hidden fees?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>No hidden fees, ever. You get a single fixed price in writing before we start.
+              The only optional ongoing cost is Local SEO, which you can cancel anytime.</p>
+          </details>
+          <details class="faq__row">
+            <summary>Do I own the site, or am I locked in?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>You own everything — the site, the code, and the domain — from day one. There’s
+              no lock-in and no proprietary platform. Leave whenever you like; the site is yours.</p>
+          </details>
+          <details class="faq__row">
+            <summary>How long does it take?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Starter sites go live in about two weeks, Business sites in about three. We commit
+              to the launch date in your written quote.</p>
+          </details>
+          <details class="faq__row">
+            <summary>I’m a tiny business. Is this overkill?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Not at all — most of our clients are 1–10 people. The same approach works for a
+              2 MSEK firm and a 600 MSEK one; the package just scales to fit.</p>
+          </details>
+          <details class="faq__row">
+            <summary>What if I don’t like it?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>You’re covered by our 30-day satisfaction guarantee. If you don’t love what we
+              deliver, you don’t pay. We’d rather earn the next referral than a reluctant client.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="container container--narrow cta__inner">
+        <div class="cta__person" aria-hidden="true">WJ</div>
+        <h2 class="cta__title">Book a 20-minute intro call with William.</h2>
+        <p class="cta__sub">No sales script. We’ll tell you honestly whether a new site
+          will move the needle for your business — and what it’d cost, fixed.</p>
+        <form class="cta__form" onsubmit="return false">
+          <input type="text" aria-label="Your name" placeholder="Your name" />
+          <input type="email" aria-label="Email or phone" placeholder="Email or phone" />
+          <button class="btn btn--primary btn--lg" type="submit">Book my call →</button>
+        </form>
+        <p class="cta__fine">Or email <a href="mailto:william@spira.se">william@spira.se</a>
+          · Free site audit included.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="wordmark" href="#top"><span class="wordmark__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="url(#spiraGrad)"><rect x="11.1" y="9.5" width="1.8" height="12" rx="0.9"/><path d="M11.9 13C8.4 13.5 5.4 11.1 5.1 7 9.1 6.8 12.3 8.8 11.9 13Z"/><path d="M12.1 11.4C11.9 7.4 14.9 4.7 19 4.9 18.8 9 15.6 11.6 12.1 11.4Z"/></svg></span>Spira</a>
+        <p>Websites for local Swedish businesses that get found, trusted &amp; booked.</p>
+        <span class="reco reco--sm">
+          <span class="reco__stars" aria-hidden="true">★★★★★</span>
+          <span class="reco__score">4.96</span>
+          <span class="reco__meta">Reco · 118 reviews</span>
+        </span>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>Packages</h4>
+          <a href="#pricing">Starter</a>
+          <a href="#pricing">Business</a>
+          <a href="#pricing">Local SEO</a>
+        </div>
+        <div>
+          <h4>Industries</h4>
+          <a href="#work">Tradespeople</a>
+          <a href="#work">Clinics</a>
+          <a href="#work">Lawyers</a>
+          <a href="#work">Cleaning</a>
+        </div>
+        <div>
+          <h4>Cities</h4>
+          <a href="#cities">Stockholm</a>
+          <a href="#cities">Göteborg</a>
+          <a href="#cities">Norrköping</a>
+          <a href="#cities">Linköping</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#process">Process</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <span>© 2026 Spira AB · Org.nr 559123-4567</span>
+      <span>Built — of course — by Spira.</span>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
