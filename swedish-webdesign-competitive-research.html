@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweden Web Design Agencies — Competitive Research</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c232d; --line:#2a323d;
+    --ink:#e6edf3; --mut:#9aa7b4; --soft:#7d8997;
+    --accent:#4c8dff; --accent2:#36d399; --gold:#f4c150; --warn:#ff7a59;
+    --grad:linear-gradient(135deg,#4c8dff,#36d399);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+
+  /* Hero */
+  header.hero{padding:64px 0 40px;border-bottom:1px solid var(--line);
+    background:radial-gradient(900px 400px at 12% -10%,rgba(76,141,255,.18),transparent 60%),
+               radial-gradient(700px 360px at 100% 0%,rgba(54,211,153,.14),transparent 55%)}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent2);font-weight:700;margin-bottom:14px}
+  h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+  h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--mut);font-size:18px;max-width:680px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .pill{background:var(--panel);border:1px solid var(--line);border-radius:999px;
+    padding:7px 14px;font-size:13px;color:var(--mut)}
+  .pill b{color:var(--ink);font-weight:600}
+
+  /* Nav */
+  nav.toc{position:sticky;top:0;z-index:5;background:rgba(13,17,23,.86);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 22px}
+  nav.toc a{white-space:nowrap;color:var(--mut);font-size:13.5px;font-weight:600;
+    padding:7px 12px;border-radius:8px}
+  nav.toc a:hover{color:var(--ink);background:var(--panel)}
+
+  section{padding:54px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(22px,3vw,30px);margin:0 0 6px;font-weight:800;letter-spacing:-.01em}
+  h2 .num{color:var(--soft);font-weight:700;margin-right:10px}
+  .lead{color:var(--mut);max-width:760px;margin:0 0 26px}
+
+  /* KPI strip */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 16px}
+  .kpi .v{font-size:30px;font-weight:800;background:var(--grad);-webkit-background-clip:text;
+    background-clip:text;color:transparent;letter-spacing:-.02em}
+  .kpi .l{color:var(--mut);font-size:13px;margin-top:4px}
+
+  /* Matrix weight bars */
+  .matrix{display:grid;gap:12px;margin-top:8px}
+  .mrow{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .mrow .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .mrow .name{font-weight:700}
+  .mrow .w{font-weight:800;color:var(--accent2)}
+  .bar{height:8px;border-radius:6px;background:var(--panel2);margin:10px 0 8px;overflow:hidden}
+  .bar > i{display:block;height:100%;background:var(--grad);border-radius:6px}
+  .mrow .why{color:var(--soft);font-size:13.5px}
+
+  /* Table */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin-top:8px}
+  table{border-collapse:collapse;width:100%;min-width:680px;font-size:14px}
+  th,td{padding:12px 12px;text-align:center;border-bottom:1px solid var(--line)}
+  th{background:var(--panel2);color:var(--mut);font-size:12px;text-transform:uppercase;
+    letter-spacing:.05em;font-weight:700;position:sticky;top:0}
+  td.name,th.name{text-align:left;font-weight:600;color:var(--ink)}
+  tbody tr:hover{background:var(--panel)}
+  .total{font-weight:800}
+  .rk{display:inline-flex;width:24px;height:24px;align-items:center;justify-content:center;
+    border-radius:7px;background:var(--panel2);font-weight:800;font-size:13px;color:var(--mut)}
+  tr.t1 .rk{background:var(--gold);color:#1a1400}
+  tr.t1 td,tr.t2 td,tr.t3 td{background:rgba(244,193,80,.04)}
+  tr.t2 .rk{background:#c9d2dc;color:#10151b}
+  tr.t3 .rk{background:#d39a6a;color:#1a0e00}
+  .scorebadge{display:inline-block;min-width:52px;padding:3px 8px;border-radius:8px;font-weight:800;
+    background:var(--panel2)}
+  .s-hi{background:rgba(54,211,153,.16);color:#7af0c0}
+  .s-mid{background:rgba(244,193,80,.14);color:#f4cf78}
+  .s-lo{background:rgba(255,122,89,.14);color:#ff9e85}
+  .note{color:var(--soft);font-size:13px;margin-top:12px}
+
+  /* Top 5 cards */
+  .cards{display:grid;gap:16px;margin-top:8px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 22px;
+    position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--grad)}
+  .card .hd{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .medal{font-size:26px}
+  .card h3{margin:0;font-size:20px;font-weight:800}
+  .card .where{color:var(--soft);font-size:13.5px}
+  .scorechip{margin-left:auto;font-weight:800;font-size:18px;
+    background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .card p{margin:14px 0 0;color:#cfd8e2;font-size:15px}
+  .card .lesson{margin-top:14px;padding:12px 14px;background:var(--panel2);border-radius:10px;
+    font-size:14px;border-left:3px solid var(--accent2)}
+  .card .lesson b{color:var(--accent2)}
+
+  /* Principles */
+  .princ{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+  .p{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .p .n{font-weight:800;color:var(--accent);font-size:13px;letter-spacing:.04em}
+  .p h4{margin:6px 0 8px;font-size:16px}
+  .p p{margin:0;color:var(--soft);font-size:14px}
+
+  /* Playbook */
+  .play{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+  .pcol{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .pcol h4{margin:0 0 12px;font-size:15px;display:flex;align-items:center;gap:8px}
+  .pcol h4 .dot{width:9px;height:9px;border-radius:50%;background:var(--accent2)}
+  .pcol ul{margin:0;padding:0;list-style:none}
+  .pcol li{position:relative;padding:6px 0 6px 26px;font-size:14px;color:#cfd8e2;border-top:1px solid var(--line)}
+  .pcol li:first-child{border-top:0}
+  .pcol li::before{content:"✓";position:absolute;left:0;top:6px;color:var(--accent2);font-weight:800}
+
+  .callout{background:linear-gradient(135deg,rgba(76,141,255,.12),rgba(54,211,153,.10));
+    border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:30px}
+  .callout b{color:#fff}
+
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;
+    background:rgba(255,122,89,.14);color:#ff9e85;margin-left:6px;vertical-align:middle}
+
+  footer{padding:40px 0 60px;color:var(--soft);font-size:13px}
+  .disc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+    color:var(--mut);font-size:13.5px;margin-top:20px}
+
+  @media(max-width:760px){
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .princ,.play{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Competitive Research · Firecrawl · 2026‑06‑16</span>
+    <h1>Sweden's Best <span class="g">Web Design Agencies</span><br>for the SMB Website Segment</h1>
+    <p class="sub">Who wins, why they win, and the repeatable principles you can copy to build a high‑performing website consultancy for local & service businesses.</p>
+    <div class="meta">
+      <span class="pill">Lens: <b>Local SMB & service businesses</b></span>
+      <span class="pill">Field: <b>23 agencies</b></span>
+      <span class="pill">Cities: <b>Stockholm · Göteborg · Malmö · National</b></span>
+      <span class="pill">Signals: <b>Reviews · SEO · Offer · Site · Proof · Portfolio</b></span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap">
+    <a href="#field">Field</a>
+    <a href="#matrix">Matrix</a>
+    <a href="#ranking">Ranking</a>
+    <a href="#top5">Top 5</a>
+    <a href="#principles">Principles</a>
+    <a href="#playbook">Playbook</a>
+    <a href="#method">Method</a>
+  </div>
+</nav>
+
+<!-- FIELD -->
+<section id="field">
+  <div class="wrap">
+    <h2><span class="num">01</span>The competitive field</h2>
+    <p class="lead">A long list of 23 agencies across three tiers. The matrix is tuned to <b>your</b> segment — so elite agencies serving a different customer (global e‑commerce) score lower here by design, not by quality.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="v">23</div><div class="l">agencies on the long list</div></div>
+      <div class="kpi"><div class="v">17</div><div class="l">core SMB / volume agencies</div></div>
+      <div class="kpi"><div class="v">4.95</div><div class="l">top Reco rating (Rawdesigns, 109 reviews)</div></div>
+      <div class="kpi"><div class="v">1,200+</div><div class="l">sites built by the SEO leader (Interwebsite)</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MATRIX -->
+<section id="matrix">
+  <div class="wrap">
+    <h2><span class="num">02</span>The judging matrix</h2>
+    <p class="lead">Six factors, weighted for success as a <b>local‑SMB website agency</b>. Reviews + SEO = 45% on purpose: getting found and getting trusted is the whole game — and both are objectively measurable.</p>
+    <div class="matrix">
+      <div class="mrow">
+        <div class="top"><span class="name">Reviews &amp; ratings</span><span class="w">25%</span></div>
+        <div class="bar"><i style="width:100%"></i></div>
+        <div class="why">For SMB buyers, third‑party proof (Reco/Google) is the #1 trust driver — and review <em>volume</em> matters as much as the score.</div>
+      </div>
+      <div class="mrow">
+        <div class="top"><span class="name">SEO / organic visibility</span><span class="w">20%</span></div>
+        <div class="bar"><i style="width:80%"></i></div>
+        <div class="why">SMBs find agencies by searching. Ranking for <em>webbyrå [city]</em> is both proof of skill and the agency's own lead engine.</div>
+      </div>
+      <div class="mrow">
+        <div class="top"><span class="name">Offer clarity &amp; positioning</span><span class="w">15%</span></div>
+        <div class="bar"><i style="width:60%"></i></div>
+        <div class="why">The biggest differentiator in a commoditized market: a specific ICP + productized scope + transparent pricing converts.</div>
+      </div>
+      <div class="mrow">
+        <div class="top"><span class="name">Website quality (design / UX)</span><span class="w">15%</span></div>
+        <div class="bar"><i style="width:60%"></i></div>
+        <div class="why">The site <em>is</em> the portfolio. (Assessed on design/UX/structure — not a measured PageSpeed test.)</div>
+      </div>
+      <div class="mrow">
+        <div class="top"><span class="name">Social proof &amp; case studies</span><span class="w">15%</span></div>
+        <div class="bar"><i style="width:60%"></i></div>
+        <div class="why">Testimonials, named clients and volume claims de‑risk the purchase.</div>
+      </div>
+      <div class="mrow">
+        <div class="top"><span class="name">Portfolio strength &amp; client calibre</span><span class="w">10%</span></div>
+        <div class="bar"><i style="width:40%"></i></div>
+        <div class="why">Relevant references (SMB + a few marquee logos) signal "we've done your exact thing."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RANKING -->
+<section id="ranking">
+  <div class="wrap">
+    <h2><span class="num">03</span>Scored ranking</h2>
+    <p class="lead">Sub‑scores are 1–5; the weighted <b>Total is out of 100</b>. Tuned to the SMB‑website segment.</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th><th class="name">Agency</th>
+            <th>Reviews<br><small>25</small></th><th>SEO<br><small>20</small></th>
+            <th>Offer<br><small>15</small></th><th>Site<br><small>15</small></th>
+            <th>Proof<br><small>15</small></th><th>Folio<br><small>10</small></th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="t1"><td><span class="rk">1</span></td><td class="name">Rawdesigns</td><td>5.0</td><td>4.0</td><td>5.0</td><td>4.5</td><td>5.0</td><td>4.5</td><td class="total"><span class="scorebadge s-hi">93.5</span></td></tr>
+          <tr class="t2"><td><span class="rk">2</span></td><td class="name">Getonnet</td><td>4.0</td><td>4.0</td><td>5.0</td><td>4.5</td><td>4.5</td><td>4.0</td><td class="total"><span class="scorebadge s-hi">86.0</span></td></tr>
+          <tr class="t3"><td><span class="rk">3</span></td><td class="name">Guidelight Solutions</td><td>5.0</td><td>3.5</td><td>4.0</td><td>4.5</td><td>4.5</td><td>4.0</td><td class="total"><span class="scorebadge s-hi">86.0</span></td></tr>
+          <tr><td><span class="rk">4</span></td><td class="name">The Generation</td><td>3.5</td><td>5.0</td><td>3.5</td><td>4.5</td><td>4.5</td><td>4.5</td><td class="total"><span class="scorebadge s-hi">84.0</span></td></tr>
+          <tr><td><span class="rk">5</span></td><td class="name">Interwebsite</td><td>3.5</td><td>5.0</td><td>4.5</td><td>3.0</td><td>4.5</td><td>4.0</td><td class="total"><span class="scorebadge s-hi">81.5</span></td></tr>
+          <tr><td><span class="rk">6</span></td><td class="name">MEGAWEBB</td><td>4.5</td><td>3.5</td><td>4.0</td><td>4.0</td><td>4.0</td><td>3.5</td><td class="total"><span class="scorebadge s-mid">79.5</span></td></tr>
+          <tr><td><span class="rk">7</span></td><td class="name">Angry Creative <span class="tag">adjacent</span></td><td>3.5</td><td>4.5</td><td>3.0</td><td>4.5</td><td>4.5</td><td>3.5</td><td class="total"><span class="scorebadge s-mid">78.5</span></td></tr>
+          <tr><td><span class="rk">8</span></td><td class="name">Hjältebyrån</td><td>3.5</td><td>4.0</td><td>4.0</td><td>4.0</td><td>3.5</td><td>3.5</td><td class="total"><span class="scorebadge s-mid">75.0</span></td></tr>
+          <tr><td><span class="rk">9</span></td><td class="name">West‑Tech</td><td>4.5</td><td>3.0</td><td>3.5</td><td>3.5</td><td>4.0</td><td>3.0</td><td class="total"><span class="scorebadge s-mid">73.5</span></td></tr>
+          <tr><td><span class="rk">10</span></td><td class="name">040</td><td>3.5</td><td>3.5</td><td>3.5</td><td>4.0</td><td>3.5</td><td>4.0</td><td class="total"><span class="scorebadge s-mid">72.5</span></td></tr>
+          <tr><td><span class="rk">11</span></td><td class="name">SELMA</td><td>4.0</td><td>3.0</td><td>3.0</td><td>3.5</td><td>3.5</td><td>3.0</td><td class="total"><span class="scorebadge s-mid">68.5</span></td></tr>
+          <tr><td><span class="rk">12</span></td><td class="name">Grebban <span class="tag">wrong segment</span></td><td>3.0</td><td>2.5</td><td>2.5</td><td>5.0</td><td>3.0</td><td>2.5</td><td class="total"><span class="scorebadge s-lo">61.5</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><b>Angry Creative</b> scores well on craft/SEO but its offer targets mid‑market WooCommerce — segment‑relevance marks it down. <b>Grebban</b> is genuinely elite (Site = 5) but serves global e‑commerce brands; judged on SMB‑website relevance it scores low. Both are craft benchmarks, not competitors.</p>
+  </div>
+</section>
+
+<!-- TOP 5 -->
+<section id="top5">
+  <div class="wrap">
+    <h2><span class="num">04</span>Top 5 — profiles &amp; reasoning</h2>
+    <p class="lead">The winners aren't better <em>designers</em> — they're better at communicating <b>trust, clarity and being found</b>.</p>
+    <div class="cards">
+
+      <div class="card">
+        <div class="hd">
+          <span class="medal">🥇</span>
+          <div><h3>Rawdesigns</h3><div class="where">Norrköping / Stockholm · Reco 4.95 (109 reviews)</div></div>
+          <span class="scorechip">93.5</span>
+        </div>
+        <p>The cleanest model in the market for your segment. A <b>surgical ICP</b> — it names its customer outright ("tradespeople, lawyers, cleaning firms, carpenters") then neutralizes the size objection in one line: works for a 2 MSEK firm and a 600 MSEK firm alike. Reco badge embedded above the fold, a testimonial wall ("love letters from our customers"), a deep reference grid (incl. McDonald's Danderyd), and a human CTA: "book an intro call with Paul."</p>
+        <div class="lesson"><b>Lesson:</b> name your customer out loud, then kill the size objection in one sentence.</div>
+      </div>
+
+      <div class="card">
+        <div class="hd">
+          <span class="medal">🥈</span>
+          <div><h3>Getonnet</h3><div class="where">Stockholm · 400+ customers</div></div>
+          <span class="scorechip">86.0</span>
+        </div>
+        <p>The most <b>productized, frictionless offer</b>. The headline <em>is</em> the offer: "Get a quote for your new site, completely hassle‑free." Four trust pillars repeat as a band — <b>always fixed prices · 400+ happy customers · custom design · fast process</b>. Messaging is outcome‑framed (design exists so "more visitors get in touch, book, or buy"). Named client cases (Newsec, Lidéns).</p>
+        <div class="lesson"><b>Lesson:</b> remove pricing anxiety — "fixed price, no hassle" beats "request a custom proposal."</div>
+      </div>
+
+      <div class="card">
+        <div class="hd">
+          <span class="medal">🥉</span>
+          <div><h3>Guidelight Solutions</h3><div class="where">National · Reco 4.86 (110 reviews)</div></div>
+          <span class="scorechip">86.0</span>
+        </div>
+        <p>The <b>highest review volume</b> in the field, paired with the most modern engineering story. It turns the review platform into a positioning claim ("top‑ranked in Sweden according to Reco.se"), offers an explicit <b>satisfaction guarantee</b> and "no hidden costs or lock‑in" — answering two top SMB fears directly. Premium stack (WordPress + Next.js/React) signals "not a template shop."</p>
+        <div class="lesson"><b>Lesson:</b> review volume is itself a headline; a guarantee + "no lock‑in" disarms the skeptic.</div>
+      </div>
+
+      <div class="card">
+        <div class="hd">
+          <span class="medal">4️⃣</span>
+          <div><h3>The Generation</h3><div class="where">Stockholm · National scale</div></div>
+          <span class="scorechip">84.0</span>
+        </div>
+        <p>The <b>authority / SEO benchmark</b>. Ranks #1 organically for "Webbyrå Stockholm" — its own ranking is its best case study. One of Sweden's largest WordPress shops with brand‑name clients (Binero, Nackademin). Less SMB‑specific in its offer, which caps it in this matrix, but it's the model for dominating search as a growth channel.</p>
+        <div class="lesson"><b>Lesson:</b> your own organic ranking is proof of competence — win the city head term.</div>
+      </div>
+
+      <div class="card">
+        <div class="hd">
+          <span class="medal">5️⃣</span>
+          <div><h3>Interwebsite</h3><div class="where">Borås / National · 1,200+ sites built</div></div>
+          <span class="scorechip">81.5</span>
+        </div>
+        <p>The <b>SEO + volume machine</b>. Programmatic long‑tail SEO at scale — a dedicated landing page per <em>industry</em> (hairdresser, car dealer, psychologist, dentist…) and per <em>city</em>. Volume as proof ("1,200+ sites built") plus a fixed‑price promise. Marked down only on site craft (dense/dated), but strategically a masterclass in being found.</p>
+        <div class="lesson"><b>Lesson:</b> build a landing page for every industry and city you serve — a compounding lead engine.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section id="principles">
+  <div class="wrap">
+    <h2><span class="num">05</span>What winners do that the rest don't</h2>
+    <p class="lead">Eight repeatable principles separating the Top 5 from the middle and lower tiers (040, Hjältebyrån, SELMA, Nätvaro, Sunbird/Squib/Crevo‑type sites).</p>
+    <div class="princ">
+      <div class="p"><div class="n">PRINCIPLE 01</div><h4>Name a specific customer</h4><p>Winners declare an ICP ("tradespeople, lawyers, hairdressers…"). Weaker sites address a generic "your company." Specificity converts — the prospect thinks <em>"that's literally me."</em></p></div>
+      <div class="p"><div class="n">PRINCIPLE 02</div><h4>Put proof above the fold</h4><p>Top 5 embed live Reco rating + count up top and run testimonial walls with named customers. Lower tiers bury proof on an "about us" page. 100+ reviews is itself a headline.</p></div>
+      <div class="p"><div class="n">PRINCIPLE 03</div><h4>Kill price &amp; risk anxiety</h4><p>"Fixed prices," "no hidden costs," "satisfaction guarantee," "hassle‑free." SMBs fear runaway invoices more than a mediocre site. Winners say the scary part out loud and defuse it.</p></div>
+      <div class="p"><div class="n">PRINCIPLE 04</div><h4>Lead with outcomes</h4><p>"Drives traffic, builds trust, generates business," "gets seen and sells." Weaker sites lead with deliverables ("we build sites in WordPress"). Sell the result, not the process.</p></div>
+      <div class="p"><div class="n">PRINCIPLE 05</div><h4>Own your search visibility</h4><p>The Top 5 rank organically for money keywords and run programmatic city + industry pages. Weaker agencies appear only inside directories — renting visibility instead of owning it.</p></div>
+      <div class="p"><div class="n">PRINCIPLE 06</div><h4>The site demonstrates the product</h4><p>Design‑led winners have fast‑feeling, modern, mobile‑first sites. Pitch and proof are the same artifact. Dense/dated sites silently undercut a "we build great websites" claim.</p></div>
+      <div class="p"><div class="n">PRINCIPLE 07</div><h4>Low‑friction, human CTAs</h4><p>A named person + a small first step: "book an intro call with Paul," "get a price proposal," "free SEO analysis." Beats a cold "Contact us" form every time.</p></div>
+      <div class="p"><div class="n">PRINCIPLE 08</div><h4>Show a repeatable process</h4><p>Winners visualize the journey (meet → scope → build → launch). It makes an intangible service feel safe and predictable. The weakest sites describe <em>what</em> but never <em>how it will go</em>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAYBOOK -->
+<section id="playbook">
+  <div class="wrap">
+    <h2><span class="num">06</span>Build‑your‑own playbook</h2>
+    <p class="lead">A prioritized checklist distilled from the winners — apply it to your own consultancy.</p>
+    <div class="play">
+      <div class="pcol">
+        <h4><span class="dot"></span>Positioning &amp; offer</h4>
+        <ul>
+          <li>Name your ICP on the homepage (e.g. "websites for tradespeople, clinics &amp; local service businesses").</li>
+          <li>Productize 1–2 packages with fixed / transparent pricing.</li>
+          <li>Add a risk reversal: guarantee, "no hidden costs," "you own your site."</li>
+          <li>Lead every section with an outcome, not a deliverable.</li>
+        </ul>
+      </div>
+      <div class="pcol">
+        <h4><span class="dot"></span>Proof</h4>
+        <ul>
+          <li>Get on Reco.se &amp; Google Business early; ask every happy client for a review.</li>
+          <li>Embed live rating + count above the fold once you hit ≥10.</li>
+          <li>Build a testimonial wall with names, photos &amp; company.</li>
+          <li>Publish 3–5 case studies with before/after + a result metric.</li>
+        </ul>
+      </div>
+      <div class="pcol">
+        <h4><span class="dot"></span>SEO / being found</h4>
+        <ul>
+          <li>Rank your own site for <em>webbyrå [city]</em> / <em>bygga hemsida [city]</em>.</li>
+          <li>Build programmatic landing pages per industry and per city.</li>
+          <li>Offer a free SEO / site audit as a lead magnet.</li>
+        </ul>
+      </div>
+      <div class="pcol">
+        <h4><span class="dot"></span>Site &amp; conversion</h4>
+        <ul>
+          <li>Make your own site the best thing in your portfolio — modern, fast, mobile‑first.</li>
+          <li>Show a clear, visual 3–6 step process.</li>
+          <li>Use a named, human, low‑friction CTA over a cold form.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <b>The one‑line summary:</b> The winners aren't the best <em>designers</em> — they're the clearest <em>communicators of trust</em>. They name who they're for, prove it with reviews, remove price/risk fear, and engineer their own search visibility. Do those four things and you'll out‑position 80% of this market.
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section id="method">
+  <div class="wrap">
+    <h2><span class="num">07</span>Method &amp; limitations</h2>
+    <p class="lead">How this was gathered — and what to weigh carefully.</p>
+    <div class="disc">
+      <b>Discovery:</b> Swedish keyword searches (<em>webbyrå Stockholm/Göteborg/Malmö, bygga hemsida, webbdesign, webbyrå för småföretag</em>) plus Reco.se, Republiken's "15 best" list, and directories (Clutch, Ocast, Manifest). Leading candidates' homepages were scraped directly to verify offer, positioning, proof and CTAs.
+    </div>
+    <div class="disc">
+      <b>Limitations:</b> (1) <b>Reco</b> is used as the primary review signal — it's where this market's trust lives and the data is structured — but it isn't identical to Google Business ratings; adding Google data would refine scores. (2) <b>Website quality is judged on design/UX/structure, not a measured Lighthouse/PageSpeed test.</b> (3) Two sites (The Generation, Crevo) block scraping and are scored from search visibility + third‑party descriptions. (4) The matrix is deliberately tuned to the <b>local‑SMB website segment</b>, so elite agencies serving other segments score lower here by design.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Sources: Reco.se (webbdesign category), Republiken "De 15 bästa webbyråerna i Sverige", and direct homepage scrapes of Rawdesigns, Getonnet, Guidelight Solutions, Interwebsite, Hjältebyrån, 040, Grebban &amp; Angry Creative, plus organic search results — gathered via Firecrawl, 2026‑06‑16.
+  </div>
+</footer>
+
+</body>
+</html>
